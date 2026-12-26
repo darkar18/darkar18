@@ -31,7 +31,7 @@ Feel free to reach out if you want to collaborate on something amazing or just c
 ## 🔗 Connect with Me
 
 - [LinkedIn](https://www.linkedin.com/in/alex-v-ajith/)
-- [Personal Blog]() Loading....
+- [Personal Blog](https://darkar18.github.io/Portfolio/)
 
 ## 🎉 Fun Fact
 
